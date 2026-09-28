@@ -1,9 +1,5 @@
-a
-
-# Sommaire
-
-
-
+> [!important]
+> Wiki en cours de création...
 
 
 ## Minecraft
